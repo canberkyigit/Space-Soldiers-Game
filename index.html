@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Soldier</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ui">
+  <h1>Space Soldier</h1>
+  <p>Destroy enemies, collect weapon packs!<br>Collect the same weapon = power up!<br>BOSS every 10 levels!<br>Don't let enemies escape!</p>
+  <button id="startBtn" onclick="startGame()">Play</button>
+</div>
+
+<div id="hud">
+  <div class="hud-item"><span class="hud-label">Score</span><span id="score">0</span></div>
+  <div class="hud-item"><span class="hud-label">HP</span><span id="hp-val">100</span></div>
+  <div class="hud-item"><span class="hud-label">Level</span><span id="wave">1</span></div>
+  <div class="hud-item"><span class="hud-label">Kill</span><span id="kills">0/4</span></div>
+  <div class="hud-item"><span class="hud-label">Ship</span><span id="shiptier">★</span></div>
+  <div class="hud-item"><span class="hud-label">Weapon</span><span id="weapon">Single Shot</span></div>
+</div>
+
+<canvas id="c"></canvas>
+
+<script src="game.js"></script>
+</body>
+</html>
